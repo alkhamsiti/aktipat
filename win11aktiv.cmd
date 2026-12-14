@@ -5,10 +5,11 @@ title Aktivasi Windows
 set "KMS_HOST=KMS=s1.keyms.id"
 
 net session >nul 2>&1
-if %errorLevel% NEQ 0 (
-    echo Jalankan file .bat ini sebagai Administrator.
-    pause
-    exit /b 1
+if %errorLevel% GTR 0 (
+    echo.
+    echo ulangi coy, Run CMD as administrator...
+    echo.
+    goto halt
 )
 
 set "EDITION_ID="
