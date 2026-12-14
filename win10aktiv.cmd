@@ -6,7 +6,7 @@ cls
 (net session >nul 2>&1)
 if %errorLevel% GTR 0 (
     echo.
-    echo Aktivasi tidak bisa dilanjut, Anda harus Run CMD as administrator...
+    echo ulangi coy, Run CMD as administrator...
     echo.
     goto halt
 )
